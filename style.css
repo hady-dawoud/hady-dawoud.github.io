@@ -37,7 +37,7 @@ h1 { max-width: 17ch; font-size: clamp(2.5rem, 6.6vw, 5.75rem); font-weight: 700
 .role { margin-top: 1.25rem; font-size: 1.25rem; }
 
 .links { display: flex; flex-wrap: wrap; gap: 0.625rem; margin-top: 1.75rem; }
-.links a { padding: 0.625rem 1.125rem; border-radius: 99px; background: #ececf0; color: var(--ink); font-weight: 600; text-decoration: none; }
+.links a { padding: 0.625rem 1.125rem; border-radius: 99px; background: #ececf0; color: var(--ink); font-weight: 600; text-align: center; text-decoration: none; }
 .links a:first-child, .links a:hover { background: var(--ink); color: #fff; }
 .links a:focus-visible { outline-color: var(--ink); }
 
