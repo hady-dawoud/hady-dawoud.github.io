@@ -280,7 +280,7 @@ article {
   z-index: 1;
 }
 
-.ev, .yks {
+.ev, .basket, .yks {
   grid-column: 1/-1;
   display: grid;
   grid-template-columns: 45% 55%;
@@ -433,6 +433,40 @@ h3 {
   align-self: end;
 }
 
+.basket {
+  grid-template-columns: 55% 45%;
+  background: #bfe8e4;
+  color: #06363d;
+}
+
+.basket .copy {
+  order: 1;
+  padding-left: 0;
+}
+
+.phones {
+  display: flex;
+  justify-content: center;
+  gap: 4%;
+  align-self: end;
+  width: 100%;
+  aspect-ratio: 2.1;
+  min-height: 0;
+  padding: 0 7%;
+}
+
+.phones img {
+  width: 30%;
+  align-self: flex-start;
+  margin-top: 13%;
+  border-radius: 9% / 4.2%;
+  box-shadow: 0 .8rem 1.8rem #06363d40;
+}
+
+.phones img:nth-child(2) {
+  margin-top: 6%;
+}
+
 .minor {
   margin-top: 2.7rem;
 }
@@ -570,8 +604,13 @@ footer .links a {
 }
 
 @media (max-width: 54rem) {
-  .ev, .yks {
+  .ev, .basket, .yks {
     grid-template-columns: 1fr;
+  }
+  .basket .copy {
+    order: 0;
+    padding-left: clamp(1.6rem,3.3vw,3.1rem);
+    padding-bottom: 0;
   }
   .fan {
     width: 85%;
@@ -653,6 +692,9 @@ footer .links a {
   }
   .ev .copy, .yks .copy {
     padding-right: 1.4rem;
+  }
+  .basket .copy {
+    padding: 1.4rem 1.4rem 0;
   }
   .ev .copy {
     display: contents;
