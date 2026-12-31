@@ -4,96 +4,156 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hady Dawoud | Computer Engineering Graduate</title>
-  <meta name="description" content="Hady Dawoud builds APIs, web apps and mobile apps. See the projects, skills and certificates of a computer engineering graduate in Egypt.">
+  <meta name="description" content="Hady Dawoud builds web apps, mobile apps and APIs. See the projects, skills and certificates of a computer engineering graduate in Egypt.">
   <meta property="og:title" content="Hady Dawoud | Computer Engineering Graduate">
-  <meta property="og:description" content="I build APIs, web apps and mobile apps. See my projects, skills and certificates.">
+  <meta property="og:description" content="I build web apps, mobile apps and APIs. See my projects, skills and certificates.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2316161a'/%3E%3Cpath d='M10 8v16M22 8v16M10 16h12' stroke='%23ffe08a' stroke-width='4'/%3E%3C/svg%3E">
+  <meta property="og:url" content="https://hady-dawoud.github.io/">
+  <meta property="og:image" content="https://hady-dawoud.github.io/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&amp;family=DM+Sans:wght@400;600;700&amp;display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to projects</a>
+  <a class="skip" href="#projects">Skip to projects</a>
+
+  <!-- Icons used below -->
+  <svg class="sr" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></g></symbol>
+  </svg>
 
   <header>
-    <h1>Hady Dawoud builds APIs, web apps and mobile apps.</h1>
-    <p class="role">Computer Engineering Graduate, Egypt</p>
-    <p class="links">
-      <a href="cv/Hady_Dawoud_CV_Online.pdf">View CV</a>
-      <a href="mailto:hady.s.dawoud@gmail.com">hady.s.dawoud@gmail.com</a>
-      <a href="https://github.com/hady-dawoud">GitHub</a>
-      <a href="https://www.linkedin.com/in/hadydawoud/">LinkedIn</a>
-    </p>
+    <div class="bar">
+      <img class="tilemark" src="assets/icon.svg" width="49" height="49" alt="">
+      <nav aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+        <a class="cv" href="cv/Hady_Dawoud_CV_Online.pdf">View CV <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </nav>
+    </div>
+    <div class="intro">
+      <div>
+        <h1>Hady Dawoud<svg class="rays" viewBox="0 0 68 66" fill="none" aria-hidden="true"><path d="M6 34 13 4M22 43 48 18M31 58l30-5" stroke="#f2b51a" stroke-width="9" stroke-linecap="round"/></svg></h1>
+        <div class="links">
+          <a class="email" href="mailto:hady.s.dawoud@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg><span>hady.s.dawoud@gmail.com</span></a>
+          <a href="https://github.com/hady-dawoud">GitHub <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="https://www.linkedin.com/in/hadydawoud/">LinkedIn <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="bio">
+        <p>I build web apps, mobile apps and APIs.</p>
+        <p>Computer engineering graduate in Egypt<br> MSA University, class of 2026</p>
+      </div>
+    </div>
   </header>
 
-  <main id="main">
+  <main>
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 class="sr" id="projects-title">Projects</h2>
+      <div class="tiles">
 
-    <section aria-labelledby="projects">
-      <h2 id="projects" class="hidden">Projects</h2>
-      <div class="projects">
-
-        <article class="invoiceflow wide">
-          <img src="assets/invoiceflow.webp" width="1280" height="564" alt="InvoiceFlow home page, showing a sample invoice">
-          <div>
-            <h3>InvoiceFlow</h3>
-            <p>Invoicing for freelancers: add a client, write the invoice, share a link and see who has paid.</p>
-            <p><b>Tricky part:</b> free accounts get three invoices a month, and deleting one must not reset the count.</p>
-            <p class="tech">Next.js, TypeScript, SQLite</p>
-            <p class="go">
-              <a href="https://invoiceflow-tawny-one.vercel.app">Live demo<span class="hidden"> of InvoiceFlow</span></a>
-              <a href="https://github.com/hady-dawoud/InvoiceFlow">Code<span class="hidden"> for InvoiceFlow</span></a>
-            </p>
+        <article class="ev">
+          <div class="copy">
+            <p class="flag"><span aria-hidden="true"></span>ZapRoute · Team project</p>
+            <h3>EV Charging Scheduler</h3>
+            <p>I built the mobile app and API for our team and deployed both on Azure. Drivers can compare stations by price, speed or distance.</p>
+            <p class="stack">React Native, FastAPI, PostgreSQL, Docker</p>
+            <div class="actions">
+              <a href="https://github.com/hady-dawoud/EV_Charging_Scheduler">View code<span class="sr"> for EV Charging Scheduler</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+          </div>
+          <div class="fan">
+            <svg class="arcs" viewBox="0 0 900 600" fill="none" aria-hidden="true">
+              <g stroke="#67e8ac" stroke-width="1.4" transform="rotate(-30 455 381)">
+                <ellipse cx="455" cy="381" rx="290" ry="212"/>
+                <ellipse cx="455" cy="381" rx="307" ry="230"/>
+                <ellipse cx="455" cy="381" rx="324" ry="248"/>
+                <ellipse cx="455" cy="381" rx="341" ry="266"/>
+                <ellipse cx="455" cy="381" rx="358" ry="284"/>
+                <ellipse cx="455" cy="381" rx="375" ry="302"/>
+                <ellipse cx="455" cy="381" rx="392" ry="320"/>
+                <ellipse cx="455" cy="381" rx="409" ry="338"/>
+                <ellipse cx="455" cy="381" rx="426" ry="356"/>
+                <ellipse cx="455" cy="381" rx="443" ry="374"/>
+                <ellipse cx="455" cy="381" rx="460" ry="392"/>
+              </g>
+            </svg>
+            <img src="assets/zaproute-home.webp" width="367" height="807" alt="ZapRoute home screen with battery level and Find Chargers button">
+            <img src="assets/zaproute-results.webp" width="367" height="807" alt="Ranked stations with their cost and charging time">
+            <img src="assets/zaproute-station.webp" width="371" height="807" alt="Station location and estimated cost on the map">
           </div>
         </article>
 
-        <article class="ev">
-          <img src="assets/ev-charging-scheduler.webp" width="1280" height="720" alt="Three screens of the app: battery level, ranked charging options with prices, and a station on the map">
-          <div>
-            <h3>EV Charging Scheduler</h3>
-            <p>A driver asks for a charge in a mobile app and gets stations ranked by price, speed or distance.</p>
-            <p><b>My part:</b> in a team, I built the mobile app and the API, and put them online on Azure.</p>
-            <p class="tech">React Native, FastAPI, Docker, Azure</p>
-            <p class="go"><a href="https://github.com/hady-dawoud/EV_Charging_Scheduler">Code<span class="hidden"> for EV Charging Scheduler</span></a></p>
+        <article class="invoice">
+          <div class="copy">
+            <h3>InvoiceFlow</h3>
+            <p>Freelancers can send a read-only invoice link and track payments. I store the monthly count on the server so deleting an invoice won’t reset the free limit.</p>
+            <p class="stack">Next.js, TypeScript, SQLite</p>
+            <div class="actions">
+              <a href="https://invoiceflow-tawny-one.vercel.app">Live demo<span class="sr"> for InvoiceFlow</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a href="https://github.com/hady-dawoud/InvoiceFlow">View code<span class="sr"> for InvoiceFlow</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
           </div>
+          <img loading="lazy" src="assets/invoiceflow.webp" width="1280" height="564" alt="InvoiceFlow home page, showing a sample invoice">
         </article>
 
         <article class="stock">
-          <img src="assets/stock-keeper.webp" width="1280" height="720" alt="Illustration of warehouse and market stock with a list of movements">
-          <div>
+          <div class="copy">
             <h3>Stock Keeper</h3>
-            <p>Inventory for a family business, in English and Arabic, with a history that can never be edited.</p>
-            <p><b>Tricky part:</b> stock can never drop below zero, and fixing a mistake adds a line instead of changing an old one.</p>
-            <p class="tech">Next.js, TypeScript, Cloudflare</p>
-            <p class="go"><a href="https://github.com/hady-dawoud/stock-keeper">Code<span class="hidden"> for Stock Keeper</span></a></p>
+            <p>I built an English and Arabic inventory app for a family business. Database triggers prevent negative stock and keep a permanent record of corrections.</p>
+            <p class="stack">Next.js, TypeScript, Cloudflare D1</p>
+            <div class="actions">
+              <a href="https://github.com/hady-dawoud/stock-keeper">View code<span class="sr"> for Stock Keeper</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
           </div>
+          <figure>
+            <img loading="lazy" src="assets/stock-keeper.webp" width="1280" height="720" alt="Illustration of warehouse and market stock with a list of movements">
+            <figcaption>Inventory illustration</figcaption>
+          </figure>
         </article>
 
-        <article class="yks wide">
-          <img src="assets/yks-takip.webp" width="1280" height="640" alt="YKS Takip sign-in page in Turkish and in English">
-          <div>
+        <article class="yks">
+          <div class="copy">
             <h3>YKS Takip</h3>
-            <p>Turkish university-exam students log practice tests and get a weekly study plan, while their teacher follows their progress.</p>
-            <p><b>Tricky part:</b> the teacher sees every student, but each student sees only their own profile.</p>
-            <p class="tech">React, Supabase, Cloudflare Workers</p>
-            <p class="go"><a href="https://yks-takip.yks-takip.workers.dev/">Live site<span class="hidden"> of YKS Takip</span></a></p>
+            <p>Students preparing for Turkey’s university exam get a weekly plan from their practice tests. I set up access so teachers can follow the whole class and students see only their own profile.</p>
+            <p class="stack">React, Supabase, Cloudflare Workers</p>
+            <div class="actions">
+              <a href="https://yks-takip.yks-takip.workers.dev/">Live site<span class="sr"> for YKS Takip</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
           </div>
+          <img loading="lazy" src="assets/yks-takip.webp" width="1280" height="640" alt="YKS Takip sign-in page in Turkish and in English">
         </article>
-
       </div>
 
-      <h3 class="more">Smaller builds</h3>
-      <ul class="also">
-        <li><a href="https://github.com/hady-dawoud/Security-System">Home security system</a> Arduino sensors that send alerts over MQTT</li>
-        <li><a href="https://github.com/hady-dawoud/TriLock">TriLock</a> A file encryption tool in Python</li>
-        <li><a href="https://github.com/hady-dawoud/asteroids">Asteroids</a> The arcade game in Python, a Boot.dev guided project</li>
+      <div class="minor">
+        <h3>Smaller projects</h3>
+        <ul>
+          <li><a href="https://github.com/hady-dawoud/Security-System">Home security system<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a><p>Arduino sensors send alerts over MQTT.</p></li>
+          <li><a href="https://github.com/hady-dawoud/TriLock">TriLock<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a><p>A file encryption tool I built in Python.</p></li>
+          <li><a href="https://github.com/hady-dawoud/asteroids">Asteroids<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a><p>A guided Boot.dev project in Python and Pygame.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="history" id="background">
+      <h2>Background</h2>
+      <ul>
+        <li><strong>B.Sc. Computer Systems Engineering</strong><p>MSA University, class of 2026</p></li>
+        <li><strong>IT intern at Atrium Quality Contractors</strong><p>Talaat Mostafa Group, Aug to Sep 2025</p></li>
+        <li><strong>2nd place at the CSE Hackathon</strong><p>My team built Synthetic Eye, an attendance system using face recognition.</p></li>
       </ul>
     </section>
 
-    <section aria-labelledby="skills">
-      <h2 id="skills">Skills</h2>
-      <dl class="skills">
+    <section class="skills">
+      <h2>Skills</h2>
+      <dl>
         <div><dt>Backend</dt><dd>Python, FastAPI, PostgreSQL</dd></div>
         <div><dt>Web and mobile</dt><dd>TypeScript, React, Next.js, React Native</dd></div>
         <div><dt>Tools</dt><dd>Git, Linux, Docker, Azure</dd></div>
@@ -101,47 +161,54 @@
       </dl>
     </section>
 
-    <section aria-labelledby="certificates">
-      <h2 id="certificates">Certificates</h2>
-      <!--
-        TO ADD A CERTIFICATE: put the file in the certificates folder, then copy
-        one <li> line and change the file name, title, issuer and date.
-        The first three are the highlighted ones. In file names, write %20 for a space.
-      -->
-      <ul class="certs">
-        <li><a href="certificates/bootdev_certificate_Learn%20Object%20Oriented%20Programming%20in%20Python.png">Object Oriented Programming in Python</a> <span>Boot.dev</span> <span>Aug 2026</span></li>
-        <li><a href="certificates/freeCodeCamp_Responsive-Web-Design.jpg">Responsive Web Design</a> <span>freeCodeCamp</span> <span>Sep 2024</span> <a class="verify" href="https://www.freecodecamp.org/certification/hady-dawoud/responsive-web-design">Verify<span class="hidden"> Responsive Web Design</span></a></li>
-        <li><a href="certificates/bootdev_certificate_Learn%20Linux.png">Learn Linux</a> <span>Boot.dev</span> <span>Aug 2026</span></li>
-        <li><a href="certificates/bootdev_certificate_Learn%20Git.png">Learn Git</a> <span>Boot.dev</span> <span>Aug 2026</span></li>
-        <li><a href="certificates/bootdev_certificate_Build%20Asteroids%20using%20Python%20and%20Pygame.png">Build Asteroids using Python and Pygame</a> <span>Boot.dev</span> <span>Aug 2026</span></li>
-        <li><a href="certificates/bootdev_certificate_Build%20a%20BookBot%20in%20Python.png">Build a BookBot in Python</a> <span>Boot.dev</span> <span>Aug 2026</span></li>
-        <li><a href="certificates/bootdev_certificate%20-%20Introduction_To_Python.png">Introduction to Python Course</a> <span>Boot.dev</span> <span>May 2026</span></li>
-        <li><a href="certificates/datacamp_IntroToGit.pdf">Introduction to Git</a> <span>DataCamp</span> <span>May 2025</span></li>
-        <li><a href="certificates/HadySherifAbdou.DT-AI-PY-240327074611.pdf">Introduction to Python Training</a> <span>AITB</span> <span>Apr 2024</span></li>
-      </ul>
-    </section>
-
-    <section aria-labelledby="background">
-      <h2 id="background">Background</h2>
-      <ul class="background">
-        <li><b>B.Sc. Computer Systems Engineering</b> MSA University, class of 2026</li>
-        <li><b>IT Intern, Atrium Quality Contractors</b> Talaat Mostafa Group, Aug to Sep 2025</li>
-        <li><b>2nd place, CSE Hackathon</b> With my team, for Synthetic Eye: attendance by face recognition</li>
-      </ul>
+    <section class="courses" id="certificates">
+      <h2>Certificates</h2>
+      <div class="issuers">
+        <div>
+          <h3>Boot.dev</h3>
+          <ul>
+            <li><a href="certificates/bootdev_certificate_Learn%20Object%20Oriented%20Programming%20in%20Python.png"><span>Object Oriented Programming in Python</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a><time datetime="2026-08">Aug 2026</time></li>
+            <li><a href="certificates/bootdev_certificate_Learn%20Linux.png"><span>Learn Linux</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a><time datetime="2026-08">Aug 2026</time></li>
+            <li><a href="certificates/bootdev_certificate_Learn%20Git.png"><span>Learn Git</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a><time datetime="2026-08">Aug 2026</time></li>
+            <li><a href="certificates/bootdev_certificate_Build%20Asteroids%20using%20Python%20and%20Pygame.png"><span>Build Asteroids using Python and Pygame</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a><time datetime="2026-08">Aug 2026</time></li>
+            <li><a href="certificates/bootdev_certificate_Build%20a%20BookBot%20in%20Python.png"><span>Build a BookBot in Python</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a><time datetime="2026-08">Aug 2026</time></li>
+            <li><a href="certificates/bootdev_certificate%20-%20Introduction_To_Python.png"><span>Introduction to Python Course</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a><time datetime="2026-05">May 2026</time></li>
+          </ul>
+        </div>
+        <div>
+          <h3>freeCodeCamp</h3>
+          <ul>
+            <li><a href="certificates/freeCodeCamp_Responsive-Web-Design.jpg"><span>Responsive Web Design</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a><time datetime="2024-09">Sep 2024</time></li>
+            <li class="verify"><a href="https://www.freecodecamp.org/certification/hady-dawoud/responsive-web-design">Verify with freeCodeCamp <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>DataCamp</h3>
+          <ul>
+            <li><a href="certificates/datacamp_IntroToGit.pdf"><span>Introduction to Git</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a><time datetime="2025-05">May 2025</time></li>
+          </ul>
+        </div>
+        <div>
+          <h3>AITB</h3>
+          <ul>
+            <li><a href="certificates/HadySherifAbdou.DT-AI-PY-240327074611.pdf"><span>Introduction to Python Training</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a><time datetime="2024-04">Apr 2024</time></li>
+          </ul>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
+  <footer id="contact">
     <h2>Looking for a junior engineer?</h2>
-    <p class="links">
-      <a href="mailto:hady.s.dawoud@gmail.com">hady.s.dawoud@gmail.com</a>
-      <a href="cv/Hady_Dawoud_CV_Online.pdf">View CV</a>
-      <a href="https://github.com/hady-dawoud">GitHub</a>
-      <a href="https://www.linkedin.com/in/hadydawoud/">LinkedIn</a>
-    </p>
+    <div class="links">
+      <a class="email" href="mailto:hady.s.dawoud@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg><span>hady.s.dawoud@gmail.com</span></a>
+      <a href="cv/Hady_Dawoud_CV_Online.pdf">View CV <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="https://github.com/hady-dawoud">GitHub <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="https://www.linkedin.com/in/hadydawoud/">LinkedIn <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
   </footer>
 
-  <p id="copy-status" class="hidden" role="status"></p>
+  <p class="status" role="status"></p>
   <script src="script.js"></script>
 </body>
 </html>
