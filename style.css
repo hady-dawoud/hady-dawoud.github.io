@@ -444,19 +444,20 @@ h3 {
   padding-left: 0;
 }
 
+/* The screens overlap so they stay large enough to read. */
 .phones {
   display: flex;
   justify-content: center;
-  gap: 4%;
   align-self: end;
   width: 100%;
-  aspect-ratio: 2.1;
+  aspect-ratio: 1.75;
   min-height: 0;
-  padding: 0 7%;
+  padding: 0 4%;
 }
 
 .phones img {
-  width: 30%;
+  flex: none;
+  width: 41.4%;
   align-self: flex-start;
   margin-top: 13%;
   border-radius: 9% / 4.2%;
@@ -464,7 +465,8 @@ h3 {
 }
 
 .phones img:nth-child(2) {
-  margin-top: 6%;
+  z-index: 1;
+  margin: 6% -17% 0;
 }
 
 .minor {
@@ -695,6 +697,15 @@ footer .links a {
   }
   .basket .copy {
     padding: 1.4rem 1.4rem 0;
+  }
+  .phones {
+    aspect-ratio: 1.2;
+  }
+  .phones img {
+    width: 48.6%;
+  }
+  .phones img:nth-child(2) {
+    margin-inline: -28%;
   }
   .ev .copy {
     display: contents;
